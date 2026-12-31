@@ -17,7 +17,8 @@ permissions:
 
 jobs:
   build-site:
-    runs-on: ubuntu-latest
+    # The locked io-event 1.4.4 fails to compile with Ruby 3.2 on Ubuntu 26.04.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Debug dump

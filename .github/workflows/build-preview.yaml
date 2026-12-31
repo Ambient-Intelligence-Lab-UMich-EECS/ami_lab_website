@@ -18,7 +18,8 @@ permissions:
 
 jobs:
   build-preview:
-    runs-on: ubuntu-latest
+    # Use the same native Ruby build environment as the live site.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Debug dump
