@@ -1,1 +1,136 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/feed.xml" rel="self" type="application/atom+xml" /><link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/" rel="alternate" type="text/html" /><updated>2026-10-15T18:02:40+00:00</updated><id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/feed.xml</id><title type="html">Ambient Intelligence Lab</title><subtitle>We envision a future where our environments intuitively adapt in real-time to augment human abilities through Ambient Intelligence (AmI).</subtitle><entry><title type="html">Example post 3</title><link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2023/02/23/example-post-3.html" rel="alternate" type="text/html" title="Example post 3" /><published>2023-02-23T00:00:00+00:00</published><updated>2023-02-23T00:00:00+00:00</updated><id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2023/02/23/example-post-3</id><content type="html" xml:base="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2023/02/23/example-post-3.html"><![CDATA[<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>]]></content><author><name>john-doe</name></author><category term="biology," /><category term="medicine" /><summary type="html"><![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/images/photo.jpg" /><media:content medium="image" url="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/images/photo.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Example post 2</title><link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2021/09/30/example-post-2.html" rel="alternate" type="text/html" title="Example post 2" /><published>2021-09-30T00:00:00+00:00</published><updated>2021-09-30T00:00:00+00:00</updated><id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2021/09/30/example-post-2</id><content type="html" xml:base="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2021/09/30/example-post-2.html"><![CDATA[<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>]]></content><author><name>jane-smith</name></author><summary type="html"><![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></summary></entry><entry><title type="html">Example post 1</title><link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2019/01/07/example-post-1.html" rel="alternate" type="text/html" title="Example post 1" /><published>2019-01-07T00:00:00+00:00</published><updated>2019-01-07T00:00:00+00:00</updated><id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2019/01/07/example-post-1</id><content type="html" xml:base="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/2019/01/07/example-post-1.html"><![CDATA[<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>]]></content><author><name>sarah-johnson</name></author><category term="biology" /><category term="medicine" /><category term="big data" /><summary type="html"><![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></summary></entry></feed>
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/</id>
+  <title>Ambient Intelligence Lab News</title>
+  <author><name>Ambient Intelligence Lab</name></author>
+  <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/"/>
+  <link rel="self" href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/feed.xml"/>
+  <updated>2026-12-23T00:00:00+00:00</updated>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#moireskin-press</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#moireskin-press"/>
+      <title>MoiréSkin helps a robot lift a strawberry gently and grip a glass more firmly as it fills.</title>
+      <updated>2026-12-23T00:00:00+00:00</updated>
+      
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#moiredeform-award</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#moiredeform-award"/>
+      <title>Zuchen Li won first place in the undergraduate ACM Student Research Competition at MobiCom 2026 for MoiréDeform.</title>
+      <updated>2026-11-19T00:00:00+00:00</updated>
+      <summary>A camera tracks changes in the mesh of an office chair to measure breathing and posture.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#mobicom-2026-demos</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#mobicom-2026-demos"/>
+      <title>ACM MobiCom 2026 accepted three demos from AmI Lab.</title>
+      <updated>2026-09-01T00:00:00+00:00</updated>
+      
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#statescribe-uist</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#statescribe-uist"/>
+      <title>StateScribe was accepted at ACM UIST 2026.</title>
+      <updated>2026-08-01T00:00:00+00:00</updated>
+      <summary>StateScribe helps people notice what has changed when they return to a familiar place.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#moireskin-mobicom</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#moireskin-mobicom"/>
+      <title>MoiréSkin, our visuo-tactile sensor and actuator, was accepted at ACM MobiCom 2026.</title>
+      <updated>2026-08-01T00:00:00+00:00</updated>
+      <summary>MoiréSkin helps robots sense gentle contact using two layers of optical gratings.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#moirelens-sensys</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#moirelens-sensys"/>
+      <title>MoiréLens was accepted at SenSys 2026. Congratulations to Linzhen and Runqiu!</title>
+      <updated>2026-03-01T00:00:00+00:00</updated>
+      <summary>MoiréLens uses ordinary cameras and patterned backgrounds to make subtle changes in airflow visible.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#kdc-nsdi</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#kdc-nsdi"/>
+      <title>KDC was accepted at NSDI 2026. Congratulations to Xingyu!</title>
+      <updated>2025-12-10T00:00:00+00:00</updated>
+      <summary>Knowledge-Driven Communication uses vision-language models to identify and send the sensor data that matters for a given task.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#magicpatch-mobicom</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#magicpatch-mobicom"/>
+      <title>MagicPatch was accepted at MobiCom 2026. Congratulations to Shuning!</title>
+      <updated>2025-12-02T00:00:00+00:00</updated>
+      <summary>MagicPatch explores how reflective materials affect the images produced by millimeter-wave security scanners.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#earcardio-mobicom</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#earcardio-mobicom"/>
+      <title>EarCardio was accepted at MobiCom 2026. Congratulations to Yongjian!</title>
+      <updated>2025-12-02T00:00:00+00:00</updated>
+      <summary>EarCardio detects the tiny movements that accompany each heartbeat using motion sensors in wireless earbuds.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#uwbptrac-sensys</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#uwbptrac-sensys"/>
+      <title>UWB-PTrac was accepted at SenSys 2026. Congratulations to Kailai!</title>
+      <updated>2025-11-01T00:00:00+00:00</updated>
+      <summary>UWB-PTrac uses the ultra-wideband radio already installed in a car to identify which seat a phone is in.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#samsung-start</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#samsung-start"/>
+      <title>Samsung START supports our research on wearable memory aids.</title>
+      <updated>2025-08-01T00:00:00+00:00</updated>
+      <summary>Ke Sun, Anhong Guo, and Kang G. Shin received support to develop a wearable system that helps people record and recall their experiences.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#first-phd-students</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#first-phd-students"/>
+      <title>Welcome to Linzhen Zhu and Leonard Zhang, AmI Lab’s first two Ph.D. students!</title>
+      <updated>2025-08-01T00:00:00+00:00</updated>
+      
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#ultraposer-uist</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#ultraposer-uist"/>
+      <title>UltraPoser was accepted at ACM UIST 2025. Congratulations to Yadong and Shuning!</title>
+      <updated>2025-07-15T00:00:00+00:00</updated>
+      <summary>UltraPoser combines ultrasound and inertial measurements from everyday wearables to track full-body motion.</summary>
+    </entry>
+  
+    
+    <entry>
+      <id>https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#eveguard-sp</id>
+      <link href="https://ambient-intelligence-lab-umich-eecs.github.io/ami_lab_website/news/#eveguard-sp"/>
+      <title>EveGuard was accepted at IEEE S&amp;P (Oakland) 2025. Congratulations to Jung-woo!</title>
+      <updated>2025-05-01T00:00:00+00:00</updated>
+      <summary>EveGuard protects speech privacy by making it harder for nearby sensors to reconstruct conversations from vibrations.</summary>
+    </entry>
+  
+</feed>

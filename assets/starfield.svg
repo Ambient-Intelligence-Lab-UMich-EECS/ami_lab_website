@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="310" viewBox="0 0 1280 310" preserveAspectRatio="none">
+  <defs>
+    <pattern id="dust" width="233" height="147" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#bcdcff" stroke-width=".95" stroke-linecap="round" opacity=".44"
+        d="M5 9h.1M16 108h.1M31 82h.1M38 132h.1M45 23h.1M62 52h.1M81 107h.1M93 9h.1M105 29h.1M114 113h.1M124 92h.1M137 67h.1M147 15h.1M171 39h.1M175 108h.1M194 61h.1M217 84h.1M206 127h.1M219 23h.1M29 60h.1M158 99h.1M121 138h.1M68 72h.1M216 118h.1"/>
+    </pattern>
+    <pattern id="stars" width="377" height="183" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#e1ecff" stroke-width="1.45" stroke-linecap="round" opacity=".7"
+        d="M10 43h.1M69 128h.1M153 34h.1M209 89h.1M321 145h.1M247 168h.1M352 11h.1M108 74h.1M296 48h.1"/>
+    </pattern>
+    <filter id="mist" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".012 .025" numOctaves="4" seed="13"/>
+      <feColorMatrix values="0 0 0 0 .33  0 0 0 0 .56  0 0 0 0 1  0 0 0 .72 -.26"/>
+    </filter>
+    <radialGradient id="falloff">
+      <stop stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="band">
+      <ellipse cx="652" cy="130" rx="880" ry="92" fill="url(#falloff)" transform="rotate(-10 652 130)"/>
+    </mask>
+  </defs>
+  <rect width="100%" height="100%" mask="url(#band)" filter="url(#mist)"/>
+  <rect width="100%" height="100%" fill="url(#dust)"/>
+  <rect width="100%" height="100%" fill="url(#stars)"/>
+</svg>
