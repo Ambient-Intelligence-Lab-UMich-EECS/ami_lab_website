@@ -1,0 +1,93 @@
+.research-intro { max-width: 80ch; margin-top: -8px; }
+.research-intro strong { color: var(--ink); font-weight: 600; }
+.direction { margin-top: 32px; }
+.direction + .direction { margin-top: clamp(38px, 5vw, 86px); }
+.direction-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: var(--space);
+  background: radial-gradient(ellipse 70% 180% at 90% 80%, var(--aura), transparent), var(--panel);
+  border: 1px solid var(--panel-edge);
+  border-radius: var(--radius);
+  margin-bottom: var(--space);
+}
+.direction-header h2 { font-size: clamp(1.88rem, 2.8vw, 3rem); }
+.direction-header p { font-size: clamp(1rem, 1.2vw, 1.2rem); color: var(--muted); max-width: 66ch; margin-top: 10px; }
+.direction-header a {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+  padding: 11px 19px;
+  border-radius: 28px;
+  color: var(--ink);
+  background: var(--hover);
+  border: 1px solid color-mix(in srgb, var(--ink) 32%, transparent);
+}
+.research-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--space); }
+.project, .research-notes {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.project:target, .research-notes:has(:target) { border-color: var(--accent); }
+.project-screen { position: relative; aspect-ratio: 16/9; background: #050d19; }
+.project-screen video, .project-screen img { width: 100%; height: 100%; aspect-ratio: 16/9; object-fit: contain; }
+.project-screen button, .project-screen a { position: absolute; inset: 0; width: 100%; height: 100%; border: none; border-radius: 0; }
+.film-control { display: block; color: white; }
+.film-control::before {
+  position: absolute;
+  content: "";
+  right: 14px;
+  bottom: 14px;
+  height: 44px;
+  width: 44px;
+  background: #040b1cbd;
+  border: 1px solid #fffa;
+  border-radius: 50%;
+}
+.film-control .glyph { position: absolute; right: 25px; bottom: 25px; width: 22px; height: 22px; }
+.project-screen :is(a, button):focus-visible { outline-offset: -5px; }
+.project-screen :is(a, button):is(:hover, :focus-visible) .glyph { color: #00274c; }
+.project-screen :is(a, button):is(:hover, :focus-visible) .film-control::before,
+.project-screen button:is(:hover, :focus-visible)::before { background: var(--maize); border-color: transparent; }
+.project-body, .research-notes { padding: var(--space); }
+.project-body { display: flex; flex-direction: column; flex: 1; gap: 12px; }
+.project-name { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.project-name h3, .research-notes h3 { font-size: clamp(1.5rem, 2.1vw, 2rem); }
+.project-name a { color: var(--accent); font-size: .93rem; }
+.project-body p, .research-notes p { font-size: clamp(1rem, 1.12vw, 1.22rem); color: var(--muted); line-height: 1.5; }
+.project-body strong { color: var(--ink); font-weight: 620; }
+.project-body .resources { margin-top: auto; padding-top: 4px; }
+.research-notes { justify-content: center; gap: 22px; }
+.research-notes article { border-top: 1px solid var(--line); padding-top: 20px; }
+.research-notes h4 { font-size: 1.14rem; margin-bottom: 6px; }
+.research-notes h4 span { color: var(--tint); font-size: .82rem; margin-left: 6px; white-space: nowrap; }
+.related {
+  display: flex;
+  gap: 20px 3%;
+  margin-top: 24px;
+  padding-block: 26px;
+  border-block: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.related h3 { font-size: 1.18rem; margin-right: auto; }
+.related a { font-weight: 620; }
+.related span { display: block; font-weight: 400; color: var(--muted); font-size: .91rem; }
+@media (max-width: 960px) {
+  .related { display: grid; grid-template-columns: 1fr 1fr; }
+  .related h3 { grid-column: 1 / -1; }
+  .project-body .resources { font-size: .92rem; gap: 10px 14px; }
+}
+@media (max-width: 760px) {
+  .research-grid, .related { grid-template-columns: 1fr; }
+  .direction-header { flex-direction: column; align-items: start; gap: 16px; }
+  .direction-header a { font-size: .94rem; padding: 8px 15px; }
+  .related { gap: 12px; }
+  .related span { display: inline; margin-left: 4px; }
+}

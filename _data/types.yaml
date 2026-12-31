@@ -16,7 +16,7 @@ phd:
 
 master:
   icon: fa-solid fa-graduation-cap
-  description: Master Student
+  description: Master’s Student
 
 undergrad:
   icon: fa-solid fa-user-graduate

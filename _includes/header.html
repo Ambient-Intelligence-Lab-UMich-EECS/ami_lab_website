@@ -1,55 +1,32 @@
-{% assign image = page.header | default: site.header %}
-
-{% assign svg = "images/logo.svg" | file_exists %}
-{% assign png = "images/logo.png" | file_exists %}
-{% assign jpg = "images/logo.jpg" | file_exists %}
-{% assign logo = svg | default: png | default: jpg | default: nil %}
-
-<header
-  class="background"
-  style="--image: url('{{ image | relative_url | uri_escape }}')"
->
-  <a href="{{ "/" | relative_url }}" class="home">
-    {% if logo %}
-      <span class="logo">
-        {% if svg %}
-          {{ svg | file_read }}
-        {% else %}
-          <img src="{{ logo | relative_url | uri_escape }}" alt="AmI Lab logo">
-        {% endif %}
-      </span>
-    {% endif %}
-    {% if site.logo-text != false %}
-      <span class="title-text">
-        {% if site.title and site.show-title != false %}
-          <span class="title">{{ site.title }}</span>
-        {% endif %}
-        {% if site.subtitle and site.show-subtitle != false %}
-          <span class="subtitle">{{ site.subtitle }}</span>
-        {% endif %}
-      </span>
-    {% endif %}
-  </a>
-
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
-
-  <nav>
-    <a
-      href="{{ "/" | relative_url }}"
-      data-tooltip="Home"
-    >
-      Home
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="AmI Lab home">
+      <img src="{{ '/images/logo.jpg' | relative_url }}" width="46" height="38" alt="">
+      AmI Lab
     </a>
-    {% assign pages = site.pages
-      | where_exp: "page", "page.nav"
-      | sort: "nav.order"
-    %}
-    {% for page in pages %}
-      {% if page.nav %}
-        <a href="{{ page.dir | relative_url | uri_escape }}">
-          {{ page.title }}
-        </a>
-      {% endif %}
-    {% endfor %}
-  </nav>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      {% assign nav_pages = site.pages | where_exp: "item", "item.nav" | sort: "nav.order" %}
+      {% for item in nav_pages %}
+        {% unless item.nav.action %}
+          <a href="{{ item.url | relative_url }}"
+            {% if page.url == item.url %}aria-current="page"
+            {% elsif page.layout == 'member' and item.url == '/team/' %}aria-current="location"{% endif %}>{{ item.title }}</a>
+        {% endunless %}
+      {% endfor %}
+    </nav>
+    <div class="tools">
+      <button class="round theme-switch" type="button" aria-label="Switch to light mode" hidden>
+        {% include glyph.html name="sun" %}
+        {% include glyph.html name="moon" %}
+      </button>
+      <a class="contact-link" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>
+        Contact {% include glyph.html name="arrow" %}
+      </a>
+      <button class="round menu-switch" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation" hidden>
+        {% include glyph.html name="menu" %}
+        {% include glyph.html name="close" %}
+      </button>
+    </div>
+  </div>
 </header>

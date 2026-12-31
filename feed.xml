@@ -1,0 +1,25 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{% assign stories = site.data.news | sort: "date" | reverse -%}
+{% assign archive = '/news/' | absolute_url -%}
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>{{ archive | xml_escape }}</id>
+  <title>{{ site.title | xml_escape }} News</title>
+  <author><name>{{ site.title | xml_escape }}</name></author>
+  <link href="{{ archive | xml_escape }}"/>
+  <link rel="self" href="{{ '/feed.xml' | absolute_url | xml_escape }}"/>
+  <updated>{{ stories.first.date | default: site.time | date_to_xmlschema }}</updated>
+  {% for story in stories %}
+    {% assign url = archive | append: '#' | append: story.id %}
+    <entry>
+      <id>{{ url | xml_escape }}</id>
+      <link href="{{ url | xml_escape }}"/>
+      <title>{{ story.title | markdownify | strip_html | strip | escape_once }}</title>
+      <updated>{{ story.date | date_to_xmlschema }}</updated>
+      {% if story.description %}<summary>{{ story.description | xml_escape }}</summary>{% endif %}
+    </entry>
+  {% endfor %}
+</feed>

@@ -1,5 +1,223 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1145/3857925
+  title: 'GOHi: Goal-Oriented Highlight Extraction for Long-Form Egocentric Video'
+  authors:
+  - Kaylee Yaxuan Li
+  - Ke Sun
+  - Kang G. Shin
+  - Alanson P. Sample
+  - Amy Karlson
+  - Eric Whitmire
+  - Yifan Wang
+  publisher: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous
+    Technologies
+  date: '2026-12-11'
+  link: https://doi.org/hc2nnd
+  type: journal
+  orcid: 0000-0001-9563-1398
+  ke-sun: true
+  plugin: sources.py
+  file: sources.yaml
+  publishershort: ACM IMWUT (UbiComp '26)
+  image: assets/papers/gohi.webp
+  tags:
+  - Light
+  - HCI
+- id: doi:10.1145/3830398.3830475
+  title: 'StateScribe: Towards Accessible Change Awareness Across Real-World Revisits'
+  authors:
+  - Ruei-Che Chang
+  - Xirui Jiang
+  - Rosiana Natalie
+  - Hao Chen
+  - Vlad Roznyatovskiy
+  - Charlie Jianzhong Zhang
+  - Kang G. G. Shin
+  - Ke Sun
+  - Anhong Guo
+  publisher: Proceedings of the 39th Annual ACM Symposium on User Interface Software
+    and Technology
+  date: '2026-11-02'
+  link: https://github.com/HumanAILab/StateScribe
+  orcid: 0000-0001-9563-1398
+  ke-sun: true
+  plugin: sources.py
+  file: sources.yaml
+  image: images/statescribe.png
+  type: paper
+  publishershort: ACM UIST '26
+  description: Helping people notice what has changed when they revisit real-world
+    places.
+  buttons:
+  - type: source
+    text: Project
+    link: https://github.com/HumanAILab/StateScribe
+  tags:
+  - HCI
+  - Multi-modal
+- id: doi:10.1145/3795866.3796682
+  title: Attacking mmWave Imaging Using Metasurfaces Based on Intensity and Time-of-Flight
+    Manipulation
+  authors:
+  - Shuning Wang
+  - Hao Pan
+  - Yongjian Fu
+  - Xinyi Li
+  - Linghui Zhong
+  - Yaxiong Xie
+  - Ke Sun
+  - Guangtao Xue
+  - Yaoxue Zhang
+  - Ju Ren
+  publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing
+    and Networking
+  date: '2026-10-26'
+  link: https://doi.org/hc2nng
+  orcid: 0000-0001-9563-1398
+  ke-sun: true
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
+  publishershort: ACM MobiCom '26
+  image: images/magicpatch.gif
+  description: MagicPatch proposes an efficient attack on millimeter-wave security
+    screening systems using a reflective metasurface patch that can be attached to
+    clothing.
+  tags:
+  - security privacy
+  - radio frequency
+- id: doi:10.1145/3795866.3848448
+  title: "Demo: Moir\xE9Lens: Invisible Flow Visualization using Moir\xE9 Patterns"
+  authors:
+  - Linzhen Zhu
+  - Runqiu Wang
+  - Yi Rong
+  - Ke Sun
+  publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing
+    and Networking
+  date: '2026-10-26'
+  link: https://doi.org/hc2nnh
+  type: demo
+  orcid: 0000-0001-9563-1398
+  ke-sun: true
+  plugin: sources.py
+  file: sources.yaml
+  publishershort: ACM MobiCom '26
+  image: assets/demos/moirelens.jpg
+  tags:
+  - Light
+  - Environmental Sensing
+  - Extended Sensing Capabilities
+- id: doi:10.1145/3795866.3848452
+  title: "Demo: Moir\xE9Skin: Ultra-Sensitive Sensor-Actuator Visuo-Tactile Skin Using\
+    \ Moir\xE9 Patterns"
+  authors:
+  - Linzhen Zhu
+  - Liuxi Xing
+  - Runqiu Wang
+  - Ke Sun
+  publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing
+    and Networking
+  date: '2026-10-26'
+  link: https://doi.org/hc2nnj
+  type: demo
+  orcid: 0000-0001-9563-1398
+  ke-sun: true
+  plugin: sources.py
+  file: sources.yaml
+  publishershort: ACM MobiCom '26
+  image: assets/demos/moireskin.jpg
+  tags:
+  - Light
+  - Robotic Sensing
+  - Extended Sensing Capabilities
+- id: doi:10.1145/3795866.3848426
+  title: "Demo: Towards Fine-Grained Deformation Sensing through Naturally Occurring\
+    \ Moir\xE9 Patterns in Everyday Woven Surfaces"
+  authors:
+  - Linzhen Zhu
+  - Zuchen Li
+  - Weihao Jin
+  - Hyunmin Park
+  - Alanson Sample
+  - Ke Sun
+  publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing
+    and Networking
+  date: '2026-10-26'
+  link: https://doi.org/hc2nnk
+  type: demo
+  orcid: 0000-0001-9563-1398
+  ke-sun: true
+  plugin: sources.py
+  file: sources.yaml
+  publishershort: ACM MobiCom '26
+  image: assets/papers/moiredeform.jpg
+  tags:
+  - Light
+  - Health Sensing
+  - HCI
+- id: doi:10.1145/3795866.3844463
+  title: "Moir\xE9Skin: Ultra-Sensitive Sensor-Actuator Visuo-Tactile Skin using Moir\xE9\
+    \ Patterns"
+  authors:
+  - Linzhen Zhu
+  - Liuxi Xing
+  - Runqiu Wang
+  - Ke Sun
+  publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing
+    and Networking
+  date: '2026-10-26'
+  link: https://ambient-intelligence-lab-umich-eecs.github.io/MoireSkin-Page/
+  orcid: 0000-0001-9563-1398
+  ke-sun: true
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
+  publishershort: ACM MobiCom '26
+  image: images/moireskin.gif
+  description: One of the world's most sensitive visuo-tactile sensors and actuators.
+  buttons:
+  - type: website
+    text: Website
+    link: https://ambient-intelligence-lab-umich-eecs.github.io/MoireSkin-Page/
+  - type: website
+    text: Video demo
+    link: https://www.youtube.com/watch?v=LXkB8KFgHNo
+  tags:
+  - Light
+  - Robotic Sensing
+  - Extended Sensing Capabilities
+  priority: 1
+- id: doi:10.1145/3795866.3796678
+  title: Unlocking Practical Cardiac Monitoring Capabilities on True Wireless Stereo
+    Earbuds
+  authors:
+  - Yongjian Fu
+  - Ke Sun
+  - Xinyu Zhang
+  - Ruyao Wang
+  - Xinyi Li
+  - Hao Pan
+  - Yaoxue Zhang
+  - Ju Ren
+  publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing
+    and Networking
+  date: '2026-10-26'
+  link: https://doi.org/hc2nnm
+  orcid: 0000-0001-9563-1398
+  ke-sun: true
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
+  publishershort: ACM MobiCom '26
+  image: images/earcardio.gif
+  description: EarCardio repurposes the IMU sensors in true wireless stereo earbuds
+    for practical cardiac monitoring by capturing in-ear ballistocardiogram signals.
+  tags:
+  - mobile health
+  - motion sensor
+  - biosignals
 - id: doi:10.1145/3774906.3802765
   title: "Moir\xE9Lens: Bringing Schlieren Imaging into Real-World Environments Using\
     \ Moir\xE9 Patterns"
@@ -9,7 +227,7 @@
   - Yi Rong
   - Ke Sun
   publisher: Proceedings of the 24th ACM Conference on Embedded Networked Sensor Systems
-  date: '2026-05-01'
+  date: '2026-05-11'
   link: https://doi.org/hcjjbk
   orcid: 0000-0001-9563-1398
   ke-sun: true
@@ -40,7 +258,7 @@
   - Ke Sun
   - Kang G. Shin
   publisher: Proceedings of the 24th ACM Conference on Embedded Networked Sensor Systems
-  date: '2026-05-01'
+  date: '2026-05-11'
   link: https://doi.org/hcjjbm
   orcid: 0000-0001-9563-1398
   ke-sun: true
@@ -49,8 +267,8 @@
   type: paper
   publishershort: ACM/IEEE SenSys '26
   image: images/uwbptrac.jpg
-  description: UWB-Prac is a real-time seat-level smartphone localization system that
-    uses the single UWB anchor infrastructure already available in modern vehicles.
+  description: UWB-PTrac is a real-time seat-level smartphone localization system
+    that uses the single UWB anchor infrastructure already available in modern vehicles.
   tags:
   - radio frequency
   - human computer interaction
@@ -77,6 +295,7 @@
     Technologies
   date: '2026-03-16'
   link: https://doi.org/hbvtp5
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -141,9 +360,9 @@
   - security privacy
   - speech
   buttons:
-  - type: website
-    text: Demo
-    link: https://eveguard.github.io/demo/
+  - type: paper
+    text: PDF
+    link: https://samsonsjarkal.github.io/KeSun/files/sp25_EveGuard.pdf
 - id: doi:10.1145/3715014.3724047
   title: 'Poster Abstract: On-Shelf Weight Difference Estimation Through Active Vibration
     Sensing'
@@ -159,6 +378,7 @@
   publisher: Proceedings of the 23rd ACM Conference on Embedded Networked Sensor Systems
   date: '2025-05-06'
   link: https://doi.org/g9s2pm
+  type: poster
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -246,6 +466,7 @@
   publisher: ACM Transactions on Sensor Networks
   date: '2024-08-26'
   link: https://doi.org/g9s2pp
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -268,6 +489,7 @@
     Technologies
   date: '2024-03-06'
   link: https://doi.org/g9s2pq
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -318,6 +540,7 @@
   publisher: IEEE Transactions on Mobile Computing
   date: '2023-01-01'
   link: https://doi.org/g8xcd3
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -342,6 +565,7 @@
     Technologies
   date: '2022-09-06'
   link: https://doi.org/g9s2ps
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -369,6 +593,7 @@
     Technologies
   date: '2022-09-06'
   link: https://doi.org/g9s2pt
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -432,6 +657,7 @@
   publisher: IEEE Transactions on Mobile Computing
   date: '2021-04-01'
   link: https://doi.org/gghgf9
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -542,6 +768,7 @@
   publisher: IEEE Transactions on Mobile Computing
   date: '2021-11-01'
   link: https://doi.org/g9s2pw
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -589,6 +816,7 @@
     Technologies
   date: '2018-09-18'
   link: https://doi.org/ghkqxx
+  type: journal
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -693,6 +921,7 @@
     and Networking
   date: '2016-10-03'
   link: https://doi.org/g9s2p2
+  type: demo
   orcid: 0000-0001-9563-1398
   ke-sun: true
   plugin: sources.py
@@ -702,118 +931,10 @@
   tags:
   - human computer interaction
   - ultrasound
-- title: "Moir\xE9Skin: Ultra-Sensitive Sensor-Actuator Visuo-Tactile Skin using Moir\xE9\
-    \ Patterns"
-  type: paper
-  authors:
-  - Linzhen Zhu
-  - Liuxi Xing
-  - Runqiu Wang
-  - Ke Sun
-  date: '2026-11-01'
-  publishershort: ACM MobiCom '26
-  link: https://ambient-intelligence-lab-umich-eecs.github.io/MoireSkin-Page/
-  image: images/moireskin.gif
-  description: One of the world's most sensitive visuo-tactile sensors and actuators.
-  buttons:
-  - type: website
-    text: Website
-    link: https://ambient-intelligence-lab-umich-eecs.github.io/MoireSkin-Page/
-  - type: website
-    text: Video demo
-    link: https://www.youtube.com/watch?v=LXkB8KFgHNo
-  tags:
-  - Light
-  - Robotic Sensing
-  - Extended Sensing Capabilities
-  priority: 1
-  plugin: sources.py
-  file: sources.yaml
-- title: 'StateScribe: Towards Accessible Change Awareness Across Real-World Revisits'
-  image: images/statescribe.png
-  type: paper
-  authors:
-  - Ruei-Che Chang
-  - Xirui Jiang
-  - Rosiana Natalie
-  - Hao Chen
-  - Vlad Roznyatovskiy
-  - Charlie Jianzhong Zhang
-  - Kang G. G. Shin
-  - Ke Sun
-  - Anhong Guo
-  date: '2026-11-01'
-  publishershort: ACM UIST '26
-  link: https://github.com/HumanAILab/StateScribe
-  description: Helping people notice what has changed when they revisit real-world
-    places.
-  buttons:
-  - type: source
-    text: Project
-    link: https://github.com/HumanAILab/StateScribe
-  tags:
-  - HCI
-  - Multi-modal
-  plugin: sources.py
-  file: sources.yaml
-- title: Unlocking Practical Cardiac Monitoring Capabilities on True Wireless Stereo
-    Earbuds
-  type: unpublished
-  authors:
-  - Yongjian Fu
-  - Ke Sun
-  - Xinyu Zhang
-  - Ruyao Wang
-  - Xinyi Li
-  - Hao Pan
-  - Yaoxue Zhang
-  - Ju Ren
-  publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing
-    and Networking
-  date: '2026-11-01'
-  ke-sun: true
-  publishershort: ACM MobiCom '26
-  image: images/earcardio.gif
-  description: EarCardio repurposes the IMU sensors in true wireless stereo earbuds
-    for practical cardiac monitoring by capturing in-ear ballistocardiogram signals.
-  tags:
-  - mobile health
-  - motion sensor
-  - biosignals
-  plugin: sources.py
-  file: sources.yaml
-- title: Attacking mmWave Imaging Using Metasurfaces Based on Intensity and Time-of-Flight
-    Manipulation
-  type: unpublished
-  authors:
-  - Shuning Wang
-  - Yongjian Fu
-  - Hao Pan
-  - Xinyi Li
-  - Linghui Zhong
-  - Yaxiong Xie
-  - Ke Sun
-  - Guangtao Xue
-  - Yaoxue Zhang
-  - Ju Ren
-  publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing
-    and Networking
-  date: '2026-11-01'
-  ke-sun: true
-  publishershort: ACM MobiCom '26
-  image: images/magicpatch.gif
-  description: MagicPatch proposes an efficient attack on millimeter-wave security
-    screening systems using a reflective metasurface patch that can be attached to
-    clothing.
-  tags:
-  - security privacy
-  - radio frequency
-  plugin: sources.py
-  file: sources.yaml
 - title: 'From Bits to Tokens: Knowledge-Driven Generative Communication of Multimodal
     Data'
   link: https://www.usenix.org/conference/nsdi26/presentation/chen-xingyu
-  type: unpublished
+  type: paper
   authors:
   - Xingyu Chen
   - Zihao Feng
@@ -822,7 +943,7 @@
   - Ke Sun
   - Xinyu Zhang
   publisher: 23rd USENIX Symposium on Networked Systems Design and Implementation
-  date: '2026-05-01'
+  date: '2026-05-04'
   ke-sun: true
   publishershort: USENIX NSDI '26
   image: images/kdc.png

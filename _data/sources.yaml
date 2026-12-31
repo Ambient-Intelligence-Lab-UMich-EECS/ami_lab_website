@@ -1,3 +1,27 @@
+# Keep individual DOIs for demos, even when the title matches the full paper.
+- id: doi:10.1145/3857925
+  publishershort: ACM IMWUT (UbiComp '26)
+  image: assets/papers/gohi.webp
+  tags: [Light, HCI]
+
+- id: doi:10.1145/3795866.3848448
+  type: demo
+  publishershort: ACM MobiCom '26
+  image: assets/demos/moirelens.jpg
+  tags: [Light, Environmental Sensing, Extended Sensing Capabilities]
+
+- id: doi:10.1145/3795866.3848452
+  type: demo
+  publishershort: ACM MobiCom '26
+  image: assets/demos/moireskin.jpg
+  tags: [Light, Robotic Sensing, Extended Sensing Capabilities]
+
+- id: doi:10.1145/3795866.3848426
+  type: demo
+  publishershort: ACM MobiCom '26
+  image: assets/papers/moiredeform.jpg
+  tags: [Light, Health Sensing, HCI]
+
 - title: 'MoiréLens: Bringing Schlieren Imaging into Real-World Environments Using
     Moiré Patterns'
   type: paper
@@ -7,7 +31,7 @@
   - Yi Rong
   - Ke Sun
   publisher: Proceedings of the 24th ACM Conference on Embedded Networked Sensor Systems
-  date: '2026-05-01'
+  date: '2026-05-11'
   ke-sun: true
   publishershort: ACM/IEEE SenSys '26
   image: images/moirelens.gif
@@ -27,7 +51,8 @@
     text: Video demo
     link: https://www.youtube.com/watch?v=7msCfGH7uD4
 
-- title: 'MoiréSkin: Ultra-Sensitive Sensor-Actuator Visuo-Tactile Skin using Moiré
+- id: doi:10.1145/3795866.3844463
+  title: 'MoiréSkin: Ultra-Sensitive Sensor-Actuator Visuo-Tactile Skin using Moiré
     Patterns'
   type: paper
   authors:
@@ -35,7 +60,7 @@
   - Liuxi Xing
   - Runqiu Wang
   - Ke Sun
-  date: '2026-11-01'
+  date: '2026-10-26'
   publishershort: ACM MobiCom '26
   link: https://ambient-intelligence-lab-umich-eecs.github.io/MoireSkin-Page/
   image: images/moireskin.gif
@@ -53,7 +78,8 @@
   - Extended Sensing Capabilities
   priority: 1
 
-- title: 'StateScribe: Towards Accessible Change Awareness Across Real-World Revisits'
+- id: doi:10.1145/3830398.3830475
+  title: 'StateScribe: Towards Accessible Change Awareness Across Real-World Revisits'
   image: images/statescribe.png
   type: paper
   authors:
@@ -66,7 +92,7 @@
     - Kang G. G. Shin
     - Ke Sun
     - Anhong Guo
-  date: '2026-11-01'
+  date: '2026-11-02'
   publishershort: "ACM UIST '26"
   link: https://github.com/HumanAILab/StateScribe
   description: Helping people notice what has changed when they revisit real-world places.
@@ -76,10 +102,9 @@
       link: https://github.com/HumanAILab/StateScribe
   tags: [HCI, Multi-modal]
 
-# DO NOT EDIT, GENERATED AUTOMATICALLY
-
-- title: 'Unlocking Practical Cardiac Monitoring Capabilities on True Wireless Stereo Earbuds'
-  type: unpublished
+- id: doi:10.1145/3795866.3796678
+  title: 'Unlocking Practical Cardiac Monitoring Capabilities on True Wireless Stereo Earbuds'
+  type: paper
   authors:
   - Yongjian Fu
   - Ke Sun
@@ -90,7 +115,7 @@
   - Yaoxue Zhang
   - Ju Ren
   publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking
-  date: '2026-11-01'
+  date: '2026-10-26'
   ke-sun: true
   publishershort: "ACM MobiCom '26"
   image: images/earcardio.gif
@@ -99,12 +124,13 @@
     - mobile health
     - motion sensor
     - biosignals
-- title: 'Attacking mmWave Imaging Using Metasurfaces Based on Intensity and Time-of-Flight Manipulation'
-  type: unpublished
+- id: doi:10.1145/3795866.3796682
+  title: 'Attacking mmWave Imaging Using Metasurfaces Based on Intensity and Time-of-Flight Manipulation'
+  type: paper
   authors:
   - Shuning Wang
-  - Yongjian Fu
   - Hao Pan
+  - Yongjian Fu
   - Xinyi Li
   - Linghui Zhong
   - Yaxiong Xie
@@ -113,7 +139,7 @@
   - Yaoxue Zhang
   - Ju Ren
   publisher: Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking
-  date: '2026-11-01'
+  date: '2026-10-26'
   ke-sun: true
   publishershort: "ACM MobiCom '26"
   image: images/magicpatch.gif
@@ -123,7 +149,7 @@
     - radio frequency
 - title: 'From Bits to Tokens: Knowledge-Driven Generative Communication of Multimodal Data'
   link: https://www.usenix.org/conference/nsdi26/presentation/chen-xingyu
-  type: unpublished
+  type: paper
   authors:
   - Xingyu Chen
   - Zihao Feng
@@ -132,7 +158,7 @@
   - Ke Sun
   - Xinyu Zhang
   publisher: 23rd USENIX Symposium on Networked Systems Design and Implementation
-  date: '2026-05-01'
+  date: '2026-05-04'
   ke-sun: true
   publishershort: "USENIX NSDI '26"
   image: images/kdc.png
@@ -199,10 +225,11 @@
     - security privacy
     - speech
   buttons:
-    - type: website
-      text: Demo
-      link: https://eveguard.github.io/demo/
+    - type: paper
+      text: PDF
+      link: https://samsonsjarkal.github.io/KeSun/files/sp25_EveGuard.pdf
 - id: doi:10.1145/3715014.3724047
+  type: poster
   title: 'Poster Abstract: On-Shelf Weight Difference Estimation Through Active Vibration
     Sensing'
   authors:
@@ -742,6 +769,7 @@
     - human computer interaction
     - ultrasound
 - id: doi:10.1145/2973750.2987385
+  type: demo
   title: Device-free gesture tracking using acoustic signals
   authors:
   - Wei Wang
@@ -768,11 +796,11 @@
   - Ke Sun
   - Kang G. Shin
   publisher: Proceedings of the 24th ACM Conference on Embedded Networked Sensor Systems
-  date: '2026-05-01'
+  date: '2026-05-11'
   ke-sun: true
   publishershort: ACM/IEEE SenSys '26
   image: images/uwbptrac.jpg
-  description: UWB-Prac is a real-time seat-level smartphone localization system that
+  description: UWB-PTrac is a real-time seat-level smartphone localization system that
     uses the single UWB anchor infrastructure already available in modern vehicles.
   tags:
   - radio frequency

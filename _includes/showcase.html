@@ -1,0 +1,39 @@
+<article class="showcase {{ include.direction.id }}" aria-labelledby="title-{{ include.direction.id }}">
+  <div class="showcase-title">
+    <h2 id="title-{{ include.direction.id }}">
+      <a href="{{ '/research/' | relative_url }}#{{ include.direction.anchor }}">
+        <span>{{ include.direction.title }}</span> {% include glyph.html name="external" %}
+      </a>
+    </h2>
+    <button type="button" class="round playback" aria-label="Play examples" hidden>
+      {% include glyph.html name="pause" %}{% include glyph.html name="play" %}
+    </button>
+  </div>
+  <div class="project-list" role="group" aria-label="{{ include.direction.title }} examples">
+    {% for project in include.projects %}
+      <a href="{{ '/research/' | relative_url }}#{{ project.anchor }}" data-project="{{ project.id }}">
+        {{ project.name }}
+      </a>
+    {% endfor %}
+  </div>
+  {% assign first = include.projects.first %}
+  <div class="demo-screen">
+    <video aria-label="{{ first.alt }}" muted playsinline preload="none" controls
+      src="{{ '/assets/demos/' | append: first.id | append: '.mp4' | relative_url }}"
+      poster="{{ '/assets/demos/' | append: first.id | append: '.jpg' | relative_url }}"></video>
+    <button class="enlarge" type="button" aria-label="Enlarge demo" aria-haspopup="dialog" hidden>
+      <span class="round">{% include glyph.html name="expand" %}</span>
+    </button>
+  </div>
+  <div class="captions">
+    {% for project in include.projects %}
+      <div class="caption" data-id="{{ project.id }}" data-alt="{{ project.alt | escape }}"{% unless forloop.first %} inert{% endunless %}>
+        <p><strong>{{ project.question }}</strong> {{ project.summary }}</p>
+        <div class="demo-meta">
+          {% include resources.html links=project.links coverage=project.id %}
+          <a class="venue" href="{{ '/projects/' | relative_url }}#{{ project.id }}" aria-label="{{ project.name }} · {{ project.venue }} publication">{{ project.venue }}</a>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</article>

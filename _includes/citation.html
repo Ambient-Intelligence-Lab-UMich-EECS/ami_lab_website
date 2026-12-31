@@ -1,165 +1,78 @@
-{% if include.lookup %}
-  {% assign citation = site.data.citations
-    | where_exp: "citation",
-      "citation.id == include.lookup or citation.title contains include.lookup"
-    | first
-  %}
-{% else %}
-  {% assign citation = include %}
-{% endif %}
-
-<div class="citation-container">
-  <div class="citation">
-    {% if include.style == "rich" and citation.image %}
-      <a
-        {% if citation.link %}
-          href="{{ citation.link | relative_url | uri_escape }}"
-        {% endif %}
-        class="citation-image"
-        aria-label="{{ citation.title | default: "citation link" | regex_strip }}"
-      >
-        <img
-          src="{{ citation.image | relative_url | uri_escape }}"
-          alt="{{ citation.title | default: "citation image" | regex_strip }}"
-          loading="lazy"
-          {% include fallback.html %}
-        >
-      </a>
+{%- assign citation = include.citation | default: include -%}
+{%- if include.lookup -%}
+  {%- assign citation = site.data.citations | where_exp: "paper", "paper.id == include.lookup or paper.title contains include.lookup" | first -%}
+{%- endif -%}
+{%- assign project = site.data.highlights | where: "image", citation.image | first -%}
+{%- assign doi = "" -%}
+{%- if citation.id contains "doi:" -%}
+  {%- assign doi = citation.id | remove_first: "doi:" -%}
+{%- endif -%}
+{%- assign key = doi | downcase -%}
+{%- assign info = site.data.paper_info[key] | default: project -%}
+{%- assign slug = info.name | default: citation.title | slugify -%}
+{%- assign id = info.id | default: slug -%}
+{%- assign tags = site.data.publication_tags[citation.title] | default: citation.tags -%}
+{%- assign venue = citation.publishershort | default: citation.publisher -%}
+{%- assign kind = citation.type | default: "paper" -%}
+{%- assign url = citation.link -%}
+{%- if doi != "" and doi -%}
+  {%- assign url = "https://doi.org/" | append: doi -%}
+{%- endif -%}
+{%- assign image = citation.image -%}
+{%- if project -%}
+  {%- assign image = "/assets/demos/" | append: project.id | append: ".jpg" -%}
+  {%- assign image = project.poster | default: image -%}
+{%- elsif info.preview -%}
+  {%- assign image = "/assets/papers/" | append: info.preview | append: ".webp" -%}
+{%- endif -%}
+<article class="paper" id="{{ id }}" tabindex="-1"
+    data-type="{{ kind | escape }}"
+    data-work="{{ info.demo_of | default: id | escape }}"
+    data-label="{{ info.name | escape }}" data-year="{{ citation.date | date: '%Y' }}"
+    data-venue="{{ venue | escape }}" data-topics="{{ tags | join: '|' | escape }}"
+    data-areas="{{ info.direction }} {{ info.also }}" data-search="{{ info.alias }} {{ citation.publisher | escape }} {{ citation.id | escape }}">
+  {% if image %}
+    <a class="paper-image" href="{{ url | default: image | relative_url | escape }}" tabindex="-1" aria-label="{{ citation.title | escape }}">
+      <img loading="lazy" decoding="async" src="{{ image | relative_url | escape }}" alt="">
+    </a>
+  {% endif %}
+  <div class="paper-copy">
+    <div class="paper-meta">
+      <strong>{{ venue | escape }}{% if kind == "demo" or kind == "poster" %} · {{ kind | capitalize }}{% endif %}</strong>
+      {% if citation.date %}<time datetime="{{ citation.date | date: '%Y-%m-%d' }}">{{ citation.date | date: "%b %Y" }}</time>{% endif %}
+      {% if doi and doi != "" %}<a href="{{ url | escape }}">doi:{{ doi }}</a>{% endif %}
+    </div>
+    <h3>{% if url %}<a href="{{ url | relative_url | escape }}">{{ citation.title | escape }}</a>{% else %}{{ citation.title | escape }}{% endif %}</h3>
+    <p class="authors">
+      {%- for author in citation.authors -%}
+        {%- assign contributor = site.members | where_exp: "person", "person.name == author or person.aliases contains author" | first -%}
+        {%- if contributor -%}
+          <a href="{{ contributor.url | relative_url }}">{{ author | escape }}</a>
+        {%- else -%}
+          {{ author | escape }}
+        {%- endif -%}
+        {%- unless forloop.last -%},{{ " " }}{%- endunless -%}
+      {%- endfor -%}
+    </p>
+    {% assign summary = project.summary | default: citation.description %}
+    {% if summary %}
+      <p class="paper-description">{{ summary | markdownify | strip_html | strip }}</p>
     {% endif %}
-
-    <div class="citation-text">
-      {% assign type = site.data.types[citation.type] %}
-      {% include icon.html icon=type.icon %}
-
-      <a
-        {% if citation.link %}
-          href="{{ citation.link | relative_url | xml_escape }}"
-        {% endif %}
-        class="citation-title"
-      >
-        {{ citation.title | default: "[no title info]" }}
-      </a>
-
-      <div
-        class="citation-authors"
-        {% if citation.authors.size > 10 %}
-          data-tooltip="{{ citation.authors | join: ", " | xml_escape }}"
-        {% endif %}
-        tabindex="0"
-      >
-        {{
-          citation.authors
-          | join: ","
-          | split: ","
-          | array_carve: 5
-          | join: ", "
-          | markdownify
-          | remove: "<p>" | remove: "</p>"
-          | default: "[no author info]"
-        }}
+    {% if info.links %}
+      {% include resources.html links=info.links %}
+      {% if project %}{% include coverage.html project=project %}{% endif %}
+    {% elsif citation.buttons.size > 0 %}
+      <div class="resources">
+        {% for action in citation.buttons %}
+          <a href="{{ action.link | relative_url | escape }}">{{ action.text | default: action.type }}{% include glyph.html name="external" %}</a>
+        {% endfor %}
       </div>
-
-      <div class="citation-details">
-        <span class="citation-publisher">
-          <span> <strong>{{- citation.publishershort | default: "[no publisher info]" -}}</strong> </span>
-        </span>
-        {% if citation.date %}
-          &nbsp;·&nbsp;
-          <span class="citation-date">
-            {{- citation.date | date: "%d %b %Y" -}}
-          </span>
-        {% endif %}
-        {% if citation.id %}
-          &nbsp;·&nbsp;
-          <span class="citation-id">
-            {{- citation.id -}}
-          </span>
-        {% endif %}
-      </div>
-
-      {% if include.style == "rich" %}
-        {% if citation.description %}
-          <div class="citation-description">
-            {{
-              citation.description
-              | markdownify
-              | remove: "<p>"
-              | remove: "</p>"
-            }}
-          </div>
-        {% endif %}
-
-        {% if citation.buttons.size > 0 %}
-          <div class="citation-buttons">
-            {% for button in citation.buttons %}
-              {%
-                include button.html
-                type=button.type
-                icon=button.icon
-                text=button.text
-                link=button.link
-                style="bare"
-              %}
-            {% endfor %}
-          </div>
-        {% endif %}
-
-        {% assign manual_tags = site.data.publication_tags[citation.title] %}
-        {% assign raw_tags = citation.tags | default: empty | join: "|" | downcase %}
-        {% assign mapped_tags = manual_tags | default: empty | join: "," %}
-        {% unless manual_tags %}
-          {% if raw_tags contains "ultrasound" or raw_tags contains "speech" %}
-            {% assign mapped_tags = mapped_tags | append: "Acoustics," %}
-          {% endif %}
-          {% if raw_tags contains "vision" %}
-            {% assign mapped_tags = mapped_tags | append: "Light," %}
-          {% endif %}
-          {% if raw_tags contains "radio frequency" %}
-            {% assign mapped_tags = mapped_tags | append: "RF," %}
-          {% endif %}
-          {% if raw_tags contains "vibration" %}
-            {% assign mapped_tags = mapped_tags | append: "Vibration," %}
-          {% endif %}
-          {% if raw_tags contains "motion sensor" %}
-            {% assign mapped_tags = mapped_tags | append: "Motion Sensors," %}
-          {% endif %}
-          {% if raw_tags contains "biosignals" %}
-            {% assign mapped_tags = mapped_tags | append: "Biosensors," %}
-          {% endif %}
-          {% if raw_tags contains "multimodal" %}
-            {% assign mapped_tags = mapped_tags | append: "Multi-modal," %}
-          {% endif %}
-          {% if raw_tags contains "ultrasound" or raw_tags contains "vision" or raw_tags contains "radio frequency" or raw_tags contains "vibration" or raw_tags contains "motion sensor" or raw_tags contains "biosignals" or raw_tags contains "multimodal" %}
-            {% assign mapped_tags = mapped_tags | append: "Extended Sensing Capabilities," %}
-          {% endif %}
-          {% if raw_tags contains "wireless communication" %}
-            {% assign mapped_tags = mapped_tags | append: "Communication," %}
-          {% endif %}
-          {% if raw_tags contains "security privacy" %}
-            {% assign mapped_tags = mapped_tags | append: "Security,Privacy,Sensor Security,Sensor Privacy Attack and Defense," %}
-          {% endif %}
-          {% if raw_tags contains "human computer interaction" %}
-            {% assign mapped_tags = mapped_tags | append: "HCI," %}
-          {% endif %}
-          {% if raw_tags contains "speech" %}
-            {% assign mapped_tags = mapped_tags | append: "Speech Processing," %}
-          {% endif %}
-          {% if raw_tags contains "mobile health" or raw_tags contains "biosignals" %}
-            {% assign mapped_tags = mapped_tags | append: "Health Sensing," %}
-          {% endif %}
-          {% if raw_tags contains "environmental sensing" %}
-            {% assign mapped_tags = mapped_tags | append: "Environmental Sensing," %}
-          {% endif %}
-          {% if raw_tags contains "mobile robotics" %}
-            {% assign mapped_tags = mapped_tags | append: "Robotic Sensing," %}
-          {% endif %}
-        {% endunless %}
-        {% assign mapped_tags = mapped_tags | split: "," | array_filter | uniq %}
-
-        {% if mapped_tags.size > 0 or citation.repo %}
-          {% include tags.html tags=mapped_tags repo=citation.repo %}
-        {% endif %}
-      {% endif %}
+    {% endif %}
+    <div class="paper-tags">
+      {% for topic in tags %}
+        {% assign query = topic | downcase | replace: " ", "-" | url_encode %}
+        <a href="{{ '/projects/' | relative_url }}?search=%22tag%3A%20{{ query }}%22" data-topic="{{ topic | escape }}">{{ topic | escape }}</a>
+      {% endfor %}
     </div>
   </div>
-</div>
+</article>

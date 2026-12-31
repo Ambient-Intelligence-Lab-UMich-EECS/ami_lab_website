@@ -1,0 +1,12 @@
+<div class="profiles" role="group" aria-label="Lab profiles and email">
+  {% assign profiles = "email,google-scholar,github,youtube" | split: "," %}
+  {% for key in profiles %}
+    {% assign network = site.data.types[key] %}
+    {% if site.links[key] %}
+      <a class="round" href="{{ network.link | replace: '$VALUE', site.links[key] | escape }}"
+        aria-label="{{ network.text }}" title="{{ network.text }}">
+        {% include glyph.html name=key %}
+      </a>
+    {% endif %}
+  {% endfor %}
+</div>

@@ -1,0 +1,13 @@
+- name: Sensing modalities
+  tags: [Acoustics, Light, RF, Vibration, Motion Sensors, Biosensors, Multi-modal]
+- name: System challenges
+  tags: [Extended Sensing Capabilities, Privacy, Security, Communication, Computation & Storage]
+- name: Applications
+  tags: [HCI, Speech Processing, Health Sensing, Environmental Sensing, Robotic Sensing, Sensor Security, Sensor Privacy Attack and Defense]
+- name: Venue areas
+  venues:
+    Mobile computing: [MobiCom, IMWUT, MobiSys, TMC]
+    Human-computer interaction: [UIST, IMWUT, MobiSys]
+    Security and privacy: [S&P, NDSS]
+    Computer networks: [NSDI, INFOCOM, SenSys]
+    ML/AI: [AAAI]

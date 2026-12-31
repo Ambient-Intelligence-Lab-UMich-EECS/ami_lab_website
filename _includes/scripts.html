@@ -1,10 +1,12 @@
-<!-- third party scripts -->
-<script src="https://unpkg.com/@popperjs/core@2" defer></script>
-<script src="https://unpkg.com/tippy.js@6" defer></script>
-<script src="https://unpkg.com/mark.js@8" defer></script>
-
-<!-- include all js in scripts folder -->
-{% assign scripts = site.static_files | where_exp: "file", "file.path contains '/_scripts'" %}
-{% for script in scripts %}
-  <script src="{{ script.path | relative_url }}"></script>
-{% endfor %}
+<script>
+  // Apply the saved theme before the first paint, including preferences from the old site.
+  const root = document.documentElement;
+  root.classList.add('js');
+  try {
+    if (localStorage.getItem('dark-mode') === 'false') root.dataset.dark = 'false';
+  } catch {}
+</script>
+<script defer src="{{ '/assets/site.js' | relative_url }}"></script>
+{% if page.script %}
+  <script defer src="{{ '/assets/' | append: page.script | append: '.js' | relative_url }}"></script>
+{% endif %}

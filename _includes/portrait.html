@@ -1,53 +1,11 @@
+{% assign member = include.member | default: include %}
 {% if include.lookup %}
-  {% assign member = site.members 
-    | where_exp: "member", "member.slug == include.lookup"
-    | first
-  %}
-{% else %}
-  {% assign member = include %}
+  {% assign member = site.members | where: 'slug', include.lookup | first %}
 {% endif %}
-
-{% assign type = site.data.types[member.role] %}
-
-<div class="portrait-wrapper">
-  <a
-    {% if page.slug != member.slug %}
-      href="{{ member.url | relative_url | uri_escape }}"
-    {% endif %}
-    class="portrait"
-    data-style="{{ include.style }}"
-    aria-label="{{ member.name | default: "member link" | regex_strip }}"
-  >
-    {% if type %}
-      {% include icon.html icon=type.icon %}
-    {% endif %}
-
-    <img
-      src="{{ member.image | relative_url | uri_escape }}"
-      class="portrait-image"
-      alt="member portrait"
-      loading="lazy"
-      {% include fallback.html %}
-    >
-
-    {% if member.name %}
-      <span class="portrait-name">
-        {{ member.name }}
-      </span>
-    {% endif %}
-
-    {% if member.description or type %}
-      <span class="portrait-description">
-        {{ member.description | default: type.description }}
-      </span>
-    {% endif %}
-
-    {% unless include.suppress_affiliation %}
-    {% if member.affiliation %}
-      <span class="portrait-affiliation">
-        {{ member.affiliation }}
-      </span>
-    {% endif %}
-    {% endunless %}
-  </a>
-</div>
+<a class="person" href="{{ member.url | relative_url }}">
+  {% include face.html person=member %}
+  <strong>{{ member.name }}</strong>
+  {% if member.role == 'phd' %}
+    <span class="person-description">{{ member.description | default: site.data.types[member.role].description | replace: ", co-advised", "<br>Co-advised" | replace: "PhD student", "Ph.D. Student" | replace: "PhD ", "Ph.D. " }}</span>
+  {% endif %}
+</a>

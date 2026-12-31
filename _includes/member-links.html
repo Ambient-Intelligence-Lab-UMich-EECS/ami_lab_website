@@ -1,0 +1,15 @@
+{% for item in include.person.links %}
+  {% assign key = item[0] %}
+  {% assign network = site.data.types[key] %}
+  {% assign href = item[1] %}
+  {% if network.link %}
+    {% assign href = network.link | replace: '$VALUE', href %}
+  {% endif %}
+  <a href="{{ href | escape }}">
+    {% if key == 'email' %}{% include glyph.html name="email" %} {{ item[1] }}
+    {% elsif key == 'home-page' %}Personal website{% include glyph.html name="external" %}
+    {% elsif key == 'scholar' %}Google Scholar{% include glyph.html name="external" %}
+    {% else %}{{ network.text | default: key }}{% include glyph.html name="external" %}
+    {% endif %}
+  </a>
+{% endfor %}

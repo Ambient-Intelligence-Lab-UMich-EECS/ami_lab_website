@@ -1,0 +1,9 @@
+{% assign person = include.person %}
+{% if person.image and person.image != 'images/fallback.svg' %}
+  <span class="face">
+    <img src="{{ person.image | relative_url | escape }}" alt="" loading="lazy" width="180" height="180">
+  </span>
+{% else %}
+  {% assign names = person.name | split: " " %}
+  <span class="face initials" aria-hidden="true">{{ names.first | slice: 0 }}{{ names.last | slice: 0 }}</span>
+{% endif %}

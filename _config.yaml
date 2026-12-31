@@ -1,9 +1,6 @@
 # site properties and page defaults
 title: Ambient Intelligence Lab
-subtitle: 
-description: We envision a future where our environments intuitively adapt in real-time to augment human abilities through Ambient Intelligence (AmI).
-header: images/background.png
-footer: images/background.png
+description: Ambient Intelligence Lab at the University of Michigan. Extending human perception. Empowering physical intelligence.
 proofer: false
 
 # site social media and other links
@@ -59,14 +56,14 @@ theme: null
 # sass settings
 sass:
   sass_dir: _styles
-
-# force jekyll to include certain files/folders
-include:
-  - _styles
-  - _scripts
+  style: compressed
+  sourcemap: never
 
 # force jekyll to exclude certain files/folders
 exclude:
   - README.md
   - LICENSE.md
   - CITATION.cff
+  - _posts/2019-01-07-example-post-1.md
+  - _posts/2021-09-30-example-post-2.md
+  - _posts/2023-02-23-example-post-3.md

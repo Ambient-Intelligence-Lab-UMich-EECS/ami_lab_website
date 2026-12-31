@@ -1,0 +1,58 @@
+.news-items { padding: 0; list-style: none; }
+.news-year { display: grid; grid-template-columns: 17% minmax(0, 1fr); border-top: 1px solid var(--line); }
+.news-year h2 {
+  align-self: start;
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(2.2rem, 3.2vw, 3.6rem);
+  font-variant-numeric: tabular-nums;
+}
+.news-year h2::before {
+  content: "";
+  background: var(--maize);
+  width: 4px;
+  height: .8em;
+  border-radius: 2px;
+}
+.news-item {
+  display: grid;
+  grid-template-columns: 6.2em minmax(0, 1fr);
+  gap: 4px 14px;
+  align-items: baseline;
+  padding-block: clamp(22px, 2vw, 36px);
+  font-size: clamp(1.04rem, 1.32vw, 1.24rem);
+}
+.news-item + .news-item { border-top: 1px solid var(--line); }
+.news-item time { color: var(--subtle); font-size: .88em; font-variant-numeric: tabular-nums; font-weight: 560; }
+.news-item a, .news-item strong { font-weight: 610; }
+.news-item a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.news-item .resources { font-size: .88em; gap: 16px; margin-top: 8px; }
+.news-description { margin-top: 6px; color: var(--muted); font-size: .94em; max-width: 84ch; }
+.lab-updates .news-item { padding-block: 16px; grid-template-columns: 4.8em minmax(0, 1fr); font-size: clamp(1rem, 1.13vw, 1.13rem); }
+.lab-updates .news-item:first-child { padding-top: 0; }
+.lab-updates .news-item:last-child { padding-bottom: 0; }
+@media (min-width: 761px) {
+  .news-year h2 { position: sticky; top: calc(var(--bar) + 28px); }
+}
+@media (max-width: 760px) {
+  .news-year { grid-template-columns: 1fr; }
+  .news-item { grid-template-columns: 5.2em minmax(0, 1fr); font-size: 1rem; }
+}
+@media (max-width: 530px) {
+  .news-item, .lab-updates .news-item { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+}
+
+.coverage-label, .press-links span {
+  display: block;
+  color: var(--accent);
+  font-size: .74rem;
+  font-weight: 640;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+.coverage-label { width: fit-content; margin-bottom: 4px; }
+.press-links { display: flex; gap: 6px 16px; align-items: center; flex-wrap: wrap; font-weight: 570; font-size: .91rem; }
+.press-links .glyph { margin-left: .16em; }
+.news-item:target { background: var(--hover); outline: 1px solid var(--line); outline-offset: 6px; }

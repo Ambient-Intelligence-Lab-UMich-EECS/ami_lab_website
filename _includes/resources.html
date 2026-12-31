@@ -1,0 +1,9 @@
+<div class="resources">
+  {% for resource in include.links %}
+    <a href="{{ resource[1] | relative_url | escape }}">{{ resource[0] }}{% include glyph.html name="external" %}</a>
+  {% endfor %}
+  {% if include.coverage %}
+    {% assign coverage = site.data.news | where: 'coverage', include.coverage | first %}
+    {% if coverage %}<a href="{{ '/news/' | relative_url }}#{{ coverage.id }}">Press {% include glyph.html name="arrow" %}</a>{% endif %}
+  {% endif %}
+</div>

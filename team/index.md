@@ -2,78 +2,45 @@
 title: Team
 nav:
   order: 3
-  tooltip: About our team
+description: Meet the faculty, students, and alumni of the Ambient Intelligence Lab at the University of Michigan.
+groups:
+  - { role: phd, title: Ph.D. Students, anchor: phd-students }
+  - { role: master, title: Master’s Students, anchor: master-students }
+  - { role: undergrad, title: Undergraduate Students, anchor: undergraduate-students }
+  - { role: alumni, title: Alumni, anchor: alumni }
 ---
 
-<style>
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(118px, 118px));
-  gap: 12px;
-  align-items: start;
-  margin: 0.45rem 0 1rem;
-  justify-content: start;
-}
-
-.team-grid .portrait {
-  margin: 0;
-  width: 118px;
-  max-width: 118px;
-  padding: 8px;
-}
-
-.team-grid .portrait-image {
-  margin-bottom: 10px;
-}
-
-.team-grid .portrait-name {
-  font-size: 0.9rem;
-}
-
-.team-grid .portrait-description {
-  font-size: 0.8rem;
-}
-
-h2 {
-  margin-top: 1.2rem;
-  margin-bottom: 0.45rem;
-}
-
-main > section p {
-  margin-bottom: 0.7rem;
-}
-</style>
-
-# {% include icon.html icon="fa-solid fa-users" %}Team
-
-Meet the people building Ambient Intelligence systems across sensing, machine learning, systems, and human-centered applications.
-
-{% include section.html %}
-
-<div class="team-grid">
-{% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" suppress_affiliation=true style="small" %}
+<div class="page-head">
+  <h1 id="team">Team</h1>
+  <a class="text-link" href="{{ '/contact/' | relative_url }}#prospective-students">Prospective students {% include glyph.html name="arrow" %}</a>
 </div>
-
-## PhD Students
-
-<div class="team-grid">
-{% include list.html data="members" component="portrait" filter="role == 'phd'" suppress_affiliation=true style="small" %}
-</div>
-
-## Master Students
-
-<div class="team-grid">
-{% include list.html data="members" component="portrait" filter="role == 'master'" suppress_affiliation=true style="small" %}
-</div>
-
-## Undergraduate Students
-
-<div class="team-grid">
-{% include list.html data="members" component="portrait" filter="role == 'undergrad'" suppress_affiliation=true style="small" %}
-</div>
-
-## Alumni
-
-<div class="team-grid">
-{% include list.html data="members" component="portrait" filter="role == 'alumni'" suppress_affiliation=true style="small" %}
+<div class="team">
+  {% assign faculty = site.members | where: "role", "principal-investigator" %}
+  {% for faculty_member in faculty %}
+    <section class="faculty">
+      <a href="{{ faculty_member.url | relative_url }}" aria-label="{{ faculty_member.name }} profile">{% include face.html person=faculty_member %}</a>
+      <div>
+        <p class="eyebrow">Principal Investigator</p>
+        <h2><a href="{{ faculty_member.url | relative_url }}">{{ faculty_member.name }}</a></h2>
+        <p>Assistant Professor, Computer Science &amp; Engineering · {{ faculty_member.affiliation }}</p>
+      </div>
+      <div class="resources">
+        <a href="{{ faculty_member.url | relative_url }}">Lab profile {% include glyph.html name="arrow" %}</a>
+        {% include member-links.html person=faculty_member %}
+      </div>
+    </section>
+  {% endfor %}
+  {% for group in page.groups %}
+    {% assign members = site.members | where: "role", group.role %}
+    {% if members.size > 0 %}
+      <section class="people-group" aria-labelledby="{{ group.anchor }}">
+        <h2 id="{{ group.anchor }}">{{ group.title }}</h2>
+        <ul class="people">
+          {% for student in members %}
+            <li>{% include portrait.html member=student %}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  {% endfor %}
 </div>

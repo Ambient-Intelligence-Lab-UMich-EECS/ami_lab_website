@@ -1,0 +1,160 @@
+# Presentation metadata for papers outside the demo gallery. Keys are DOIs.
+# A new citation is listed automatically even without an entry here.
+# Set demo_of to the original paper's page anchor to share constellation links.
+"10.1145/3857925":
+  name: GOHi
+  direction: ai
+  links:
+    PDF: https://kayleeliyx.github.io/assets/papers/Li_GOHi_IMWUT2026.pdf
+"10.1145/3795866.3848448":
+  id: moirelens-demo
+  name: MoiréLens Demo
+  demo_of: moirelens
+  direction: sensing
+  links:
+    Demo video: https://www.youtube.com/watch?v=7msCfGH7uD4
+    Project: https://ambient-intelligence-lab-umich-eecs.github.io/MoireLens-Page/
+"10.1145/3795866.3848452":
+  id: moireskin-demo
+  name: MoiréSkin Demo
+  demo_of: moireskin
+  direction: sensing
+  links:
+    Demo video: https://www.youtube.com/watch?v=LXkB8KFgHNo
+    Project: https://ambient-intelligence-lab-umich-eecs.github.io/MoireSkin-Page/
+"10.1145/3795866.3848426":
+  id: moiredeform
+  name: MoiréDeform
+  direction: sensing
+  links:
+    PDF: https://lzclink.com/projects/moiredeform/paper.pdf
+    Demo video: https://lzclink.com/projects/moiredeform/demo.mp4
+    Project: https://lzclink.com/projects/moiredeform/
+    Talk: https://lzclink.com/projects/moiredeform/talk/index.html
+"10.1109/sp61157.2025.00235":
+  name: EveGuard
+  direction: "ai sensing"
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/sp25_EveGuard.pdf
+"10.1145/3715014.3724047": { name: "Shelf weight", direction: sensing }
+"10.1609/aaai.v39i22.34537":
+  name: "Code completion"
+  direction: ai
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/aaai25_llm.pdf
+"10.14722/ndss.2025.230336":
+  name: Magmaw
+  direction: ai
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/ndss25_magmaw.pdf
+"10.1145/3666025.3699351":
+  name: RFCanvas
+  direction: ai
+  preview: rfcanvas
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/sensys24_rfcanvas.pdf
+"10.1145/3677122": { name: "Hand pose", direction: sensing }
+"10.1145/3643553":
+  name: EgoADL
+  direction: "ai sensing"
+  preview: egoadl
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/ubicomp24_egoadl.pdf
+"10.14722/ndss.2023.24077":
+  name: StealthyIMU
+  direction: "ai sensing"
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/ndss23_StealthyIMU.pdf
+"10.1109/tmc.2023.3241304":
+  name: SCALAR
+  direction: sensing
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/tmc23_scalar.pdf
+"10.1145/3550293":
+  name: LoEar
+  direction: sensing
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/ubicomp22loear.pdf
+"10.1145/3550336":
+  name: VECTOR
+  direction: sensing
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/ubicomp22vector.pdf
+"10.1145/3447993.3448626":
+  name: UltraSE
+  direction: sensing
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/mobicom21_UltraSE.pdf
+"10.1145/3412382.3458268":
+  name: ExGSense
+  direction: sensing
+  preview: exgsense
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/IPSN21_ExGSense.pdf
+"10.1109/tmc.2019.2961885": { name: WiTrace, direction: sensing, preview: witrace }
+"10.1145/3384419.3430727":
+  name: "Speech privacy"
+  direction: sensing
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/sensys20_micShield.pdf
+"10.1145/3384419.3430776":
+  name: milliEgo
+  direction: "sensing ai"
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/sensys20_milliego.pdf
+"10.1109/infocom41043.2020.9155491":
+  name: DSW
+  direction: "sensing ai"
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/infocom20_dsw.pdf
+"10.1109/infocom41043.2020.9155447":
+  name: SpiderMon
+  direction: sensing
+  preview: spidermon
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/infocom20_SpiderMon.pdf
+"10.1109/tmc.2020.2997602": { name: "Charging", direction: sensing, preview: J2 }
+"10.1145/3241539.3241568":
+  name: VSkin
+  direction: sensing
+  preview: vskin
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/mobicom18_vskin.pdf
+"10.1145/3264950":
+  name: Heartbeat
+  direction: sensing
+  preview: heartbeat
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/ubicomp18Heartbeat.pdf
+"10.1145/3225058.3225080":
+  name: "Charging"
+  id: charging-icpp
+  direction: sensing
+  preview: J2
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/ICPP18_CHATS.pdf
+"10.1145/3210240.3210315":
+  name: ARTyping
+  direction: sensing
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/mobisys18_ARTyping.pdf
+"10.1109/sahcn.2018.8397120":
+  name: WiTrace
+  id: witrace-secon
+  direction: sensing
+  preview: witrace
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/secon18_witrace.pdf
+"10.1145/2973750.2973764":
+  name: LLAP
+  direction: sensing
+  preview: llap
+  links:
+    PDF: https://samsonsjarkal.github.io/KeSun/files/mobicom16_ultrasound.pdf
+"10.1145/2973750.2987385":
+  name: LLAP Demo
+  demo_of: llap
+  direction: sensing
+  preview: llap
+  links:
+    Demo video: https://www.youtube.com/watch?v=vRQfAxAWkkM

@@ -1,6 +1,6 @@
 ---
 name: Ke Sun
-image: images/KeSun_UMich.jpg
+image: assets/team/photo_KeSun_UMich_480.jpg
 role: principal-investigator
 affiliation: University of Michigan
 links:

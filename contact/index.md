@@ -1,27 +1,48 @@
 ---
 title: Contact
 nav:
-  order: 5
-  tooltip: Email, address, and location
+  order: 6
+  action: true
+description: Get in touch with the Ambient Intelligence Lab at the University of Michigan in Ann Arbor.
 ---
 
-# {% include icon.html icon="fa-regular fa-envelope" %}Contact
-
-{%
-  include button.html
-  type="email"
-  text="kesuniot@umich.edu"
-  link="kesuniot@umich.edu"
-%}
-{%
-  include button.html
-  type="phone"
-  text="(858) 283-9276"
-  link="+1-858-283-9276"
-%}
-{%
-  include button.html
-  type="address"
-  tooltip="Our location on Google Maps for easy navigation"
-  link="https://www.google.com/maps/place/BBB+Building/@42.2930177,-83.7189469,17z/data=!3m1!4b1!4m6!3m5!1s0x883cae86591b880f:0x72e1a6c1f9d48d42!8m2!3d42.2930138!4d-83.716372!16s%2Fg%2F11cm0f1d79?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D"
-%}
+{% assign pi = site.members | where: "role", "principal-investigator" | first %}
+<div class="page-head"><h1 id="contact">Contact</h1></div>
+<div class="contact-grid">
+  <section>
+    <h2>Get in touch</h2>
+    <p>For research questions and collaborations, contact <a class="text-link" href="{{ pi.links.home-page }}">Prof. {{ pi.name }} {% include glyph.html name="external" %}</a>.</p>
+    <a class="contact-method" href="mailto:{{ site.links.email }}">{% include glyph.html name="email" %}{{ site.links.email }}</a>
+    <a class="contact-method" href="tel:+18582839276">{% include glyph.html name="phone" %}(858) 283-9276</a>
+  </section>
+  <section>
+    <h2>Visit the lab</h2>
+    <address>
+      <a href="https://cse.engin.umich.edu/about/contact/">Computer Science &amp; Engineering</a><br>
+      University of Michigan<br>
+      Bob and Betty Beyster Building<br>
+      2260 Hayward Street, Ann Arbor, MI 48109
+    </address>
+    <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bob+and+Betty+Beyster+Building+Ann+Arbor+Michigan">Open in Google Maps {% include glyph.html name="external" %}</a>
+  </section>
+  <section id="prospective-students">
+    <h2>Prospective students</h2>
+    <p>Interested in joining AmI Lab? <a class="text-link" href="mailto:{{ site.links.email }}">Email Prof. {{ pi.name }}</a> your CV and a brief description of your background and research interests.</p>
+    <div class="resources">
+      <a href="{{ '/research/' | relative_url }}">Research {% include glyph.html name="arrow" %}</a>
+      <a href="{{ '/team/' | relative_url }}">Meet the team {% include glyph.html name="arrow" %}</a>
+    </div>
+  </section>
+  <section>
+    <h2>Online</h2>
+    <div class="resources">
+      {% for keypair in site.links %}
+        {% assign key = keypair[0] %}
+        {% unless key == 'email' or key == 'twitter' %}
+          {% assign social = site.data.types[key] %}
+          <a href="{{ social.link | replace: '$VALUE', keypair[1] | escape }}">{{ social.text }}{% include glyph.html name="external" %}</a>
+        {% endunless %}
+      {% endfor %}
+    </div>
+  </section>
+</div>

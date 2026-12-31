@@ -61,6 +61,17 @@ def main(entry):
         # create source
         source = {"id": f"{id_type}:{id_value}"}
 
+        # ORCID groups demos with conference papers or posters. Keep the
+        # distinction for filtering, with explicit sources.yaml overrides.
+        summary = get_safe(work, "work-summary.0", {})
+        title = (get_safe(summary, "title.title.value") or "").strip().lower()
+        if title.startswith("demo:"):
+            source["type"] = "demo"
+        elif title.startswith(("poster:", "poster abstract:")) or summary.get("type") == "conference-poster":
+            source["type"] = "poster"
+        elif summary.get("type") == "journal-article":
+            source["type"] = "journal"
+
         # if not an id type that Manubot can cite, keep citation details
         if id_type not in manubot_prefixes:
             # get summaries

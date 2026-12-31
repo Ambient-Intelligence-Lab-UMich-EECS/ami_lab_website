@@ -1,10 +1,15 @@
 <!DOCTYPE html>
 <html lang="en" data-dark="true">
   {% include head.html %}
-  <body>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
     {% include header.html %}
-    <main>
-      {% include content.html content=content %}
+    <main id="main"{% unless page.url == "/" %} class="wrap interior"{% endunless %}>
+      {% if page.layout == "post" %}
+        {% include content.html content=content %}
+      {% else %}
+        {{ content }}
+      {% endif %}
     </main>
     {% include footer.html %}
   </body>

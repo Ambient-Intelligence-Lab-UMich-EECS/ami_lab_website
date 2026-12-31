@@ -1,0 +1,8 @@
+- id: sensing
+  title: Super Sensing
+  anchor: multimodal-projects
+  description: We use light, sound, and radio waves to measure subtle changes in our surroundings, from air currents to the pulse inside an ear.
+- id: ai
+  title: Ambient AI Systems
+  anchor: ai-native-projects
+  description: We build systems that help people notice changes, share the right sensor data, and understand when a device can be misled.

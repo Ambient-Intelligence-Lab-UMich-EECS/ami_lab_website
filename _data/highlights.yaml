@@ -1,0 +1,137 @@
+# The id matches assets/demos/<id>.{jpg,mp4}. The image matches the original
+# citation so the archive can use a lightweight preview without changing _cite.
+- id: moireskin
+  name: MoiréSkin
+  direction: sensing
+  featured: true
+  anchor: tactile-robotics-project
+  image: images/moireskin.gif
+  venue: MobiCom 2026
+  question: How gently can a robot hold a glass?
+  summary: MoiréSkin turns tiny shifts in overlapping patterns into a sense of touch for robotic grippers.
+  alt: A robot holds a glass as water pours in. A close-up shows how the pattern inside its fingertip changes.
+  links:
+    Website: https://ambient-intelligence-lab-umich-eecs.github.io/MoireSkin-Page/
+    Video: https://www.youtube.com/watch?v=LXkB8KFgHNo
+    PDF: https://samsonsjarkal.github.io/KeSun/files/mobicom26_moireskin.pdf
+
+- id: moirelens
+  name: MoiréLens
+  direction: sensing
+  featured: true
+  anchor: env-dynamics-project
+  image: images/moirelens.gif
+  venue: SenSys 2026
+  question: Can a camera see air move?
+  summary: MoiréLens makes airflow visible by measuring how it distorts a pattern behind the air.
+  alt: A camera records airflow against patterned wallpaper as a lighter and a compressed air can release gas.
+  links:
+    Website: https://ambient-intelligence-lab-umich-eecs.github.io/MoireLens-Page/
+    Video: https://www.youtube.com/watch?v=7msCfGH7uD4
+    Code: https://github.com/Ambient-Intelligence-Lab-UMich-EECS/MoireLens-Code
+    PDF: https://samsonsjarkal.github.io/KeSun/files/sensys26_moireLens.pdf
+
+- id: earcardio
+  name: EarCardio
+  direction: sensing
+  featured: true
+  anchor: health-wearables-project
+  image: images/earcardio.gif
+  venue: MobiCom 2026
+  question: Can earbuds pick up a heartbeat?
+  summary: EarCardio detects tiny head movements caused by each heartbeat using the motion sensors in wireless earbuds.
+  alt: Motion traces from an AirPods Pro earbud are aligned with reconstructed heartbeats.
+  links:
+    Video: https://www.youtube.com/watch?v=FrSbxhM5yII
+    PDF: https://samsonsjarkal.github.io/KeSun/files/mobicom26_earcardio.pdf
+
+- id: uwbprac
+  name: UWB-PTrac
+  alias: UWB-Prac
+  direction: sensing
+  anchor: uwbprac-project
+  image: images/uwbptrac.jpg
+  venue: SenSys 2026
+  question: Is the driver using the phone?
+  summary: UWB-PTrac uses a car’s existing ultra-wideband radio to locate a phone down to the seat.
+  alt: A car interior and radio measurements illustrate phone localization at different seats.
+  links:
+    Website: https://kevincklhhh.github.io/publications/2026-sensys-uwb
+    Paper: https://doi.org/10.1145/3774906.3800472
+    PDF: https://rtcl.eecs.umich.edu/rtclweb/assets/publications/2026/sensys26-cui.pdf
+
+- id: soilnutri
+  name: SoilNutri
+  direction: sensing
+  anchor: soilnutri-project
+  image: images/SoilNutri.png
+  venue: UbiComp 2026
+  question: How much water and nitrogen are in the soil?
+  summary: A buried sensor reflects radio waves so a radar above ground can measure both without a battery in the soil.
+  alt: Field photos show the buried sensor and the radar used to read it.
+  links:
+    Website: https://juexingwang.github.io/project/soilnutri/
+    Paper: https://doi.org/10.1145/3789674
+    PDF: https://juexingwang.github.io/files/Ubicomp26_SoilNutri.pdf
+
+- id: statescribe
+  name: StateScribe
+  direction: ai
+  featured: true
+  anchor: wearable-memory-project
+  image: images/statescribe.png
+  venue: UIST 2026
+  question: What changed since my last visit?
+  summary: StateScribe compares two visits to help blind and low-vision shoppers find out what’s missing from a shelf.
+  alt: Two 3D views of a shop shelf line up to reveal a missing bottle of detergent.
+  links:
+    Video: https://www.youtube.com/watch?v=N0rclrcOw_4
+    Code: https://github.com/HumanAILab/StateScribe
+    PDF: https://rueiche.com/assets/pdf/statescribe.pdf
+
+- id: kdc
+  name: KDC
+  direction: ai
+  featured: true
+  anchor: ai-optimization-project
+  image: images/kdc.png
+  venue: NSDI 2026
+  question: Which parts of a picture matter?
+  summary: KDC uses the viewer’s task to decide which details of a scene to send over a limited connection.
+  alt: The same nursery photo has different priority maps for watching the baby and watching the dog.
+  links:
+    Website: https://bit2token.github.io/
+    Video: https://www.youtube.com/watch?v=7MA8veJWNNk
+    Paper: https://www.usenix.org/conference/nsdi26/presentation/chen-xingyu
+    PDF: https://www.usenix.org/system/files/nsdi26-chen-xingyu.pdf
+
+- id: magicpatch
+  name: MagicPatch
+  also: sensing
+  direction: ai
+  featured: true
+  anchor: secure-sensing-project
+  image: images/magicpatch.gif
+  venue: MobiCom 2026
+  question: Can a scanner get the shape wrong?
+  summary: MagicPatch shows how reflective materials can change the image a millimeter-wave scanner produces.
+  alt: A demonstration compares the object in front of the scanner with its millimeter-wave image.
+  links:
+    Video: https://www.youtube.com/watch?v=Vgy-u9HlQOo
+    Paper: https://doi.org/10.1145/3795866.3796682
+
+- id: ultraposer
+  name: UltraPoser
+  direction: sensing
+  anchor: activity-reasoning-project
+  image: images/25UIST_ultraposer.gif
+  poster: assets/papers/ultraposer.webp
+  venue: UIST 2025
+  question: How do everyday wearables capture a full-body pose?
+  summary: UltraPoser combines motion sensors with ultrasound to track the relative positions of devices on the body.
+  alt: UltraPoser tracks a person's movements and reconstructs a full-body pose.
+  links:
+    Video: https://www.youtube.com/watch?v=P93l3j6mSCw
+    Code: https://github.com/leeyadong/UltraPoser
+    PDF: https://samsonsjarkal.github.io/KeSun/files/uist25_ultraposer.pdf
+    Animation: /images/25UIST_ultraposer.gif

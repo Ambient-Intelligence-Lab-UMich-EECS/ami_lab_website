@@ -1,0 +1,9 @@
+{% assign coverage_entry = site.data.news | where: "coverage", include.project.id | first %}
+{% if coverage_entry %}
+  <div class="press-links">
+    <span>In the news</span>
+    {% for outlet in coverage_entry.links %}
+      <a href="{{ outlet.url | escape }}">{{ outlet.label }}{% include glyph.html name="external" %}</a>
+    {% endfor %}
+  </div>
+{% endif %}
